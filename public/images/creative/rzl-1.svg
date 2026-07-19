@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <rect width="1200" height="1500" fill="#f7f7f4"/>
+  <path d="M0 0h1200v1500H0z" fill="url(#grid)"/>
+  <defs><pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0v72" fill="none" stroke="#050505" stroke-opacity=".08" stroke-width="4"/></pattern></defs>
+  <rect x="96" y="116" width="420" height="96" fill="#e7fa00" stroke="#050505" stroke-width="10"/>
+  <rect x="108" y="128" width="420" height="96" fill="none" stroke="#050505" stroke-width="10"/>
+  <text x="126" y="180" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="#050505">LANDSCAPE</text>
+  <text x="92" y="780" font-family="Arial, sans-serif" font-size="132" font-weight="900" fill="#050505">VREDEBURG</text>
+  <text x="96" y="900" font-family="Arial, sans-serif" font-size="132" font-weight="900" fill="#050505">FRAME</text>
+  <rect x="760" y="980" width="260" height="260" fill="#00d4ff" stroke="#050505" stroke-width="10" transform="rotate(8 890 1110)"/>
+  <text x="96" y="1370" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#050505">@rzl.r4ka / 2026</text>
+</svg>

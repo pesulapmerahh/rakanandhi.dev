@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <rect width="1200" height="1500" fill="#f7f7f4"/>
+  <path d="M0 0h1200v1500H0z" fill="url(#dots)"/>
+  <defs><pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="5" fill="#050505" fill-opacity=".08"/></pattern></defs>
+  <rect x="92" y="110" width="410" height="90" fill="#ff2d78" stroke="#050505" stroke-width="10"/>
+  <text x="120" y="168" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#fff">CINEMATIC</text>
+  <text x="90" y="745" font-family="Arial, sans-serif" font-size="122" font-weight="900" fill="#050505">MENEMANI</text>
+  <text x="92" y="880" font-family="Arial, sans-serif" font-size="122" font-weight="900" fill="#050505">SENJA</text>
+  <rect x="760" y="990" width="250" height="250" fill="#00d4ff" stroke="#050505" stroke-width="10"/>
+  <text x="96" y="1370" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#050505">@evictus.entertainment / 2025</text>
+</svg>

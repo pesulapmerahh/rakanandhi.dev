@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <rect width="1200" height="1500" fill="#050505"/>
+  <rect x="52" y="52" width="1096" height="1396" fill="#f7f7f4" stroke="#e7fa00" stroke-width="12"/>
+  <rect x="92" y="110" width="410" height="90" fill="#ff2d78" stroke="#050505" stroke-width="10"/>
+  <text x="120" y="168" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#fff">CINEMATIC</text>
+  <text x="90" y="730" font-family="Arial, sans-serif" font-size="132" font-weight="900" fill="#050505">HOPECORE</text>
+  <text x="92" y="860" font-family="Arial, sans-serif" font-size="132" font-weight="900" fill="#050505">CINEMATIC</text>
+  <polygon points="850,1030 1040,1140 850,1250" fill="#00d4ff" stroke="#050505" stroke-width="10"/>
+  <text x="96" y="1370" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#050505">@rzl.r4ka / 2026</text>
+</svg>

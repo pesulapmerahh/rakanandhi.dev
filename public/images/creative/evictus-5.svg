@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <rect width="1200" height="1500" fill="#f7f7f4"/>
+  <rect x="92" y="110" width="260" height="90" fill="#00d4ff" stroke="#050505" stroke-width="10"/>
+  <text x="120" y="168" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#050505">EVENT</text>
+  <text x="90" y="700" font-family="Arial, sans-serif" font-size="100" font-weight="900" fill="#050505">MEMAYU</text>
+  <text x="92" y="820" font-family="Arial, sans-serif" font-size="100" font-weight="900" fill="#050505">HAYUNING</text>
+  <text x="92" y="940" font-family="Arial, sans-serif" font-size="100" font-weight="900" fill="#050505">BAWANA</text>
+  <rect x="760" y="1040" width="260" height="160" fill="#39ff14" stroke="#050505" stroke-width="10"/>
+  <text x="96" y="1370" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#050505">@evictus.entertainment / 2025</text>
+</svg>
