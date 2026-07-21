@@ -16,7 +16,7 @@ export interface Achievement {
   title: string;
   org: string;
   period: string;
-  iconName: "trophy" | "code2" | "camera" | "award";
+  iconName: "trophy" | "code2" | "camera" | "award" | "book-open";
   accent: string;
   tags: string[];
   rotate: string;

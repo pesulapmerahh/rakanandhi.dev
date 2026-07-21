@@ -2,6 +2,16 @@ import type { Achievement } from "@/types";
 
 export const achievements: Achievement[] = [
   {
+    id: "phi-xxii",
+    title: "Finalis PHI ke XXII",
+    org: "Universitas Islam Malang",
+    period: "2023",
+    iconName: "trophy",
+    accent: "bg-hot-pink text-white",
+    tags: ["Matematika", "Ilmiah", "Finalis", "Unisma"],
+    rotate: "1.5deg",
+  },
+  {
     id: "iik-science",
     title: "Juara Harapan 1",
     org: "Science Competition — IIK Bhakti Wiyata Nasional",
@@ -40,5 +50,15 @@ export const achievements: Achievement[] = [
     accent: "bg-lime text-black",
     tags: ["Fotografi", "Kompetisi Pelajar", "Karya Visual"],
     rotate: "1deg",
+  },
+  {
+    id: "fikruna-redaktur",
+    title: "Redaktur PJ Dokumentasi",
+    org: "Redaksi FIKRUNA — MTsN 2 Kota Kediri",
+    period: "2025",
+    iconName: "book-open",
+    accent: "bg-electric-blue text-black",
+    tags: ["Majalah Tahunan", "Dokumentasi", "Editorial", "Redaksi"],
+    rotate: "-1.5deg",
   },
 ];

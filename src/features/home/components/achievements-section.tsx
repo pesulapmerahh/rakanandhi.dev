@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { motion, useInView } from "motion/react";
-import { Trophy, Award, Camera, Code2 } from "lucide-react";
+import { Trophy, Award, Camera, Code2, BookOpen } from "lucide-react";
 import { achievements } from "@/components/data";
 import type { Achievement } from "@/types";
 
@@ -11,6 +11,7 @@ const iconMap: Record<Achievement["iconName"], React.ComponentType<{ className?:
   code2: Code2,
   camera: Camera,
   award: Award,
+  "book-open": BookOpen,
 };
 
 export function AchievementsSection() {
